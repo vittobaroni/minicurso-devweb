@@ -1,0 +1,43 @@
+/* tem mais coisa pra frente, vou pegar depois */
+
+.hero{
+    height: 100vh;
+    background-color: blueviolet;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--branco);
+}
+.hero-content{
+    max-width: 700px;
+}
+
+.hero p{
+    font-size: 1,1rem;
+    margin-bottom: 2rem;
+}
+.button{
+    background-color: var(--branco);
+    color: var(--roxo);
+    padding: 0.8rem 1.5rem;
+    border-radius: 30px;
+    font-weight: 600;
+}
+.button:hover{
+    background-color: var(--cinza-claro);
+    color: var(--branco);
+    transition: 0.2s;
+}
+
+/*galeria*/
+main{
+    padding: 6rem 2rem 4rem;
+    text-align: center;
+}
+main h2{
+    font-size: 2rem;
+    color: var(--roxo-escuro);
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
